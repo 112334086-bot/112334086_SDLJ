@@ -1,0 +1,142 @@
+/* ===== GOOGLE FONT ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* ===== RESET ===== */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ===== BODY ===== */
+body{
+    background: linear-gradient(135deg, #2c3e50, #060b0c);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container{
+    width: 100%;
+    max-width: 900px;
+    background: #f4f6f8;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+
+/* ===== HEADINGS ===== */
+h1, h2, h3{
+    text-align: center;
+    margin-bottom: 20px;
+    color: #3868a3;
+    font-weight: 600;
+}
+
+/* ===== NAV LINKS ===== */
+.nav{
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.nav a{
+    margin: 0 8px;
+}
+
+/* ===== LINKS & BUTTONS ===== */
+a, button{
+    text-decoration: none;
+    background: linear-gradient(135deg, #121313, #0d0d0e);
+    color: #1a1919;
+    padding: 10px 18px;
+    border-radius: 25px;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+a:hover, button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* ===== FORMS ===== */
+form{
+    margin-top: 20px;
+}
+
+input{
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+}
+
+input:focus{
+    border-color: #4ca1af;
+}
+
+/* ===== FORM BUTTON ===== */
+form button{
+    width: 100%;
+    margin-top: 15px;
+}
+
+/* ===== MESSAGE ===== */
+.msg{
+    margin-top: 15px;
+    text-align: center;
+    color: green;
+    font-weight: 500;
+}
+
+/* ===== TABLE (future use) ===== */
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th, table td{
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+table th{
+    background: #2c3e50;
+    color: #fff;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:768px){
+    .container{
+        padding: 20px;
+        margin: 20px;
+    }
+}
+img{
+    transition: transform 0.3s ease;
+}
+img:hover{
+    transform: scale(1.05);
+}
+
+input, textarea {
+    width: 250px;
+    padding: 8px;
+    margin: 5px 0;
+}
+
+textarea {
+    height: 80px;
+}
